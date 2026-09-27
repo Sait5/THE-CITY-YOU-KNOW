@@ -1,0 +1,56 @@
+[
+  {
+    "scene": "unknown",
+    "title": "File:Lissabon - Alfama - Rua da Adica - 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Alfama_-_Rua_da_Adica_-_1.jpg",
+    "author": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, converted to WebP; cropped and animated in the site."
+  },
+  {
+    "scene": "food",
+    "title": "File:Pastel de Nata Pastéis de Belém (3780458880).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pastel_de_Nata_Past%C3%A9is_de_Bel%C3%A9m_(3780458880).jpg",
+    "author": "Yusuke Kawasaki from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, converted to WebP; cropped and animated in the site."
+  },
+  {
+    "scene": "arrival",
+    "title": "File:Lisbon panorama from the Bairro Alto.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisbon_panorama_from_the_Bairro_Alto.jpg",
+    "author": "Dudva",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, converted to WebP; cropped and animated in the site."
+  },
+  {
+    "scene": "places",
+    "title": "File:Lisbon Torre de Belém BW 2018-10-03 16-33-21.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisbon_Torre_de_Bel%C3%A9m_BW_2018-10-03_16-33-21.jpg",
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, converted to WebP; cropped and animated in the site."
+  },
+  {
+    "scene": "views",
+    "title": "File:Panorama-Lisbon-Graca.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama-Lisbon-Graca.jpg",
+    "author": "acediscovery",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized, converted to WebP; cropped and animated in the site."
+  },
+  {
+    "scene": "panorama",
+    "title": "Lisbon Chiado panorama",
+    "source": "https://commons.wikimedia.org/wiki/File:LIsbon_Chiado_panorama_(29123008041).jpg",
+    "author": "Retinafunk",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "Resized to 4096x2048 WebP; perspective poster derived from original; interactive spherical projection."
+  }
+]

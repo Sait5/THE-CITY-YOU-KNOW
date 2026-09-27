@@ -1,0 +1,57 @@
+[
+  {
+    "id": "a9638f7b-a144-4e20-8254-d052d18b17a2",
+    "image": "/media/panoramas/belem-0.jpg",
+    "longitude": -9.2061555,
+    "latitude": 38.695773,
+    "heading": 73,
+    "source": "https://panoramax.openstreetmap.fr/images/a9/63/8f/7b/a144-4e20-8254-d052d18b17a2.jpg",
+    "author": "Rémi_",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rank": 17
+  },
+  {
+    "id": "3ad8ed41-d106-4c20-9df9-46892045a820",
+    "image": "/media/panoramas/belem-1.jpg",
+    "longitude": -9.2060666,
+    "latitude": 38.6957929,
+    "heading": 79,
+    "source": "https://panoramax.openstreetmap.fr/images/3a/d8/ed/41/d106-4c20-9df9-46892045a820.jpg",
+    "author": "Rémi_",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rank": 21
+  },
+  {
+    "id": "7f843ecb-5cd6-47b1-a830-045531beda57",
+    "image": "/media/panoramas/belem-2.jpg",
+    "longitude": -9.2059653,
+    "latitude": 38.6958122,
+    "heading": 85,
+    "source": "https://panoramax.openstreetmap.fr/images/7f/84/3e/cb/5cd6-47b1-a830-045531beda57.jpg",
+    "author": "Rémi_",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rank": 25
+  },
+  {
+    "id": "c3cd96b7-b811-4184-8a40-748abd2eb9d4",
+    "image": "/media/panoramas/belem-3.jpg",
+    "longitude": -9.2058732,
+    "latitude": 38.6958146,
+    "heading": 80,
+    "source": "https://panoramax.openstreetmap.fr/images/c3/cd/96/b7/b811-4184-8a40-748abd2eb9d4.jpg",
+    "author": "Rémi_",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rank": 29
+  },
+  {
+    "id": "c9d639ff-8a50-4f43-a102-f4c370296405",
+    "image": "/media/panoramas/belem-4.jpg",
+    "longitude": -9.2057774,
+    "latitude": 38.6958327,
+    "heading": 63,
+    "source": "https://panoramax.openstreetmap.fr/images/c9/d6/39/ff/8a50-4f43-a102-f4c370296405.jpg",
+    "author": "Rémi_",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rank": 33
+  }
+]
